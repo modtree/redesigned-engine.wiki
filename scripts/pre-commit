@@ -1,0 +1,20 @@
+#! /bin/sh
+
+rm _Sidebar.md && touch _Sidebar.md
+
+# generates sidebar to match Home.md,
+# but with a logo at the top
+echo "[[[images/logo.svg]]](Home)\n-----" >> _Sidebar.md
+
+# echo "[Home](Home)" > _Sidebar.md
+
+# remove all lines starting with an alphabet
+# typeset headings
+# remove empty lines
+cat Home.md \
+  | sed -r 's/^[A-Za-z].*$//g' \
+  | sed -r 's/^## ([A-Za-z]*)/\1\n-----/g' \
+  | sed -r '/^$/d' \
+  >> _Sidebar.md
+
+git add _Sidebar.md
