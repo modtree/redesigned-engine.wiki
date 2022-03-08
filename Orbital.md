@@ -1,7 +1,7 @@
 * [Google Drive][g-drive]
-  * [proposal][g-proposal]
-  * [ideas][g-ideas]
-* [figma board][figma-board]
+  * [Proposal][g-proposal]
+  * [Ideas][g-ideas]
+* [Figma Board][figma-board]
 
 [figma-board]: https://www.figma.com/file/EiZIJVUGL1YvYI2RnohUGI/modtree?node-id=0%3A1
 [g-proposal]: https://docs.google.com/document/d/1gBbD-y9SexUG2_8gm2GttwzdeTn7WFD83G5bMSheXzI
