@@ -1,3 +1,4 @@
+* [Bullets][workflowy]
 * [Google Drive][g-drive]
   * [Proposal][g-proposal]
   * [Ideas][g-ideas]
@@ -7,3 +8,4 @@
 [g-proposal]: https://docs.google.com/document/d/1gBbD-y9SexUG2_8gm2GttwzdeTn7WFD83G5bMSheXzI
 [g-drive]: https://drive.google.com/drive/folders/1fYGgPc6kMgRIcXtD96U07Djq98Ia0jAm
 [g-ideas]: https://docs.google.com/document/d/1qrF5vq2s3b73bYabStEEsozw_4j6_FIp2d8RIKyckP8
+[workflowy]: https://workflowy.com/s/orbital/IjkLB11H6PMJjrKK
