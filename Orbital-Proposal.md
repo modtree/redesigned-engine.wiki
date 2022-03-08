@@ -1,10 +1,8 @@
-Proposal for Orbital 2022
-
-### Team Name:
+### Team Name
 
 modtree
 
-### Proposed Level of Achievement:
+### Proposed Level of Achievement
 
 Artemis
 
