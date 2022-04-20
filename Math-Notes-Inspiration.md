@@ -6,3 +6,4 @@ Ideas to learn from existing implementations of online math notes
   * closed loop linking (always leave a link for the user to jump back)
 * [proofwiki.org](https://proofwiki.org/wiki/Cotangent_of_Sum)
   * proofs include the theorem used for each line, which have links to the proof for that theorem
+* [planetmath.org](https://planetmath.org/listofcommonlimits)
